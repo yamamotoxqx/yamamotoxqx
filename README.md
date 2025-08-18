@@ -1,4 +1,3 @@
-![　background](https://ymd.one/img/github-readme2.png)
 
 
 # Hi there 👋
