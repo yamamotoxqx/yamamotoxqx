@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "description": "README用SVGの素材(フォント・アイコン)。 npm install → python3 build.py ../assets で再生成",
+  "dependencies": {
+    "@expo-google-fonts/line-seed-jp": "^0.4.3",
+    "@expo-google-fonts/zen-maru-gothic": "^0.4.2",
+    "simple-icons": "^16.39.0"
+  }
+}

@@ -1,35 +1,28 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="yamamotoxqx — 天からまぶしいAIロボットがノートPCを抱えて降りてきて「だいたいやっておきました」と言っている様子" src="./assets/header-light.svg" width="100%">
+</picture>
 
+<p align="center">
+  <a href="https://link.yam.im">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/links-dark.svg">
+      <img alt="link.yam.im" src="./assets/links-light.svg">
+    </picture>
+  </a>
+</p>
 
-# Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg">
+  <img alt="Tech: HTML, CSS, JavaScript, WordPress, Swift, Linux, Debian, Proxmox, Docker, nginx, Cloudflare, Git, GitHub" src="./assets/tech-light.svg" width="100%">
+</picture>
 
-yamamotoxqxです。<br>
-プログラミングが楽しくて、いろいろな言語を勉強しています。将来は、プログラミングを使って、何か役に立つものを作りたいと思っています。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hobbies-dark.svg">
+  <img alt="Hobbies: ゲーム(Valorant / スト6 / Minecraft)、ものづくり(3Dプリンター / Fusion 360)、寝ること(その間にClaudeが働いてます)" src="./assets/hobbies-light.svg" width="100%">
+</picture>
 
-# My hobbies
-
-* 寝ること
-<br>  寝るのは大好きです。
-
-* ゲーム
-  * Valorant
-  * ストリートファイター6
-  <br>とかなんとなくやってます。
-
-
-
-
-
-<!--
-**yamamotoxqx/yamamotoxqx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/credit-dark.svg">
+  <img alt="成果物の貢献度(体感): Claude 90%、yamamotoxqx 10%" src="./assets/credit-light.svg" width="100%">
+</picture>
